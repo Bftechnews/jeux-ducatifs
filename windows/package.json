@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Jeux educatifs de francais pour debutants",
   "main": "main.js",
-  "author": "Maitresse Sati Hassanet",
+  "author": "Jeux de francais",
   "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.0.0" },
   "build": {
     "appId": "com.maitresse.jeuxfrancais",
