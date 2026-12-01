@@ -1,0 +1,23 @@
+OBTENIR LE .APK (Android) ET LE .EXE (Windows)
+(La méthode A produit les deux : onglet Actions > "Build Windows" donne l'installateur .exe)
+
+
+A) Sans rien installer (le plus simple) : compilation automatique GitHub
+   1. Créez un compte gratuit sur github.com, puis un nouveau dépôt (bouton "New").
+   2. Envoyez TOUT le contenu de ce dossier (y compris le dossier caché .github) dans le dépôt
+      ("Add file" > "Upload files").
+   3. Onglet "Actions" > "Build APK" > "Run workflow". Après 3-5 minutes,
+      téléchargez "JeuxDeFrancais-apk" : il contient app-debug.apk.
+   4. Copiez l'APK sur le téléphone Android, ouvrez-le et autorisez
+      "l'installation depuis cette source".
+
+B) Sur votre ordinateur (Node.js 20+, Java 21 et Android Studio/SDK installés) :
+      npm install
+      npx cap add android
+      npx cap sync android
+      cd android && ./gradlew assembleDebug
+   APK : android/app/build/outputs/apk/debug/app-debug.apk
+
+C) Sans APK : mettez le dossier "www" en ligne (GitHub Pages, Netlify...),
+   ouvrez le lien dans Chrome sur Android > menu > "Installer l'application".
+   Le jeu fonctionne ensuite hors ligne.

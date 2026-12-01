@@ -1,0 +1,15 @@
+{
+  "name": "jeux-de-francais",
+  "productName": "Jeux de francais",
+  "version": "1.0.0",
+  "description": "Jeux educatifs de francais pour debutants",
+  "main": "main.js",
+  "author": "Maitresse Sati Hassanet",
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.0.0" },
+  "build": {
+    "appId": "com.maitresse.jeuxfrancais",
+    "productName": "Jeux de francais",
+    "files": ["main.js", "index.html"],
+    "win": { "target": ["nsis", "portable"] }
+  }
+}
